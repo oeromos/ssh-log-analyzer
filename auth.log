@@ -1,0 +1,10 @@
+Nov 27 09:14:02 server sshd[1021]: Failed password for root from 203.0.113.45 port 52114 ssh2
+Nov 27 09:14:05 server sshd[1021]: Failed password for root from 203.0.113.45 port 52116 ssh2
+Nov 27 09:14:09 server sshd[1021]: Failed password for admin from 203.0.113.45 port 52120 ssh2
+Nov 27 09:14:12 server sshd[1021]: Failed password for admin from 203.0.113.45 port 52122 ssh2
+Nov 27 09:14:16 server sshd[1021]: Failed password for ubuntu from 203.0.113.45 port 52125 ssh2
+Nov 27 09:14:20 server sshd[1021]: Accepted password for ubuntu from 203.0.113.45 port 52130 ssh2
+Nov 27 09:20:41 server sshd[1033]: Accepted password for ose from 198.51.100.7 port 40022 ssh2
+Nov 27 09:31:08 server sshd[1047]: Failed password for ose from 198.51.100.7 port 40310 ssh2
+Nov 27 10:02:33 server sshd[1059]: Failed password for root from 192.0.2.88 port 33001 ssh2
+Nov 27 10:02:37 server sshd[1059]: Failed password for root from 192.0.2.88 port 33004 ssh2 
