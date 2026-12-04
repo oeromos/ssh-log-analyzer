@@ -7,6 +7,7 @@ A Python script that analyzes Linux SSH authentication logs to detect brute-forc
 - Shows which usernames attackers are targeting
 - Warns when an IP that failed repeatedly later logs in successfully
 - Saves a summary to `report.txt`
+- Splunk searches reproducing the same detections (see splunk_searches.md).
 
 ## How to run
 1. Install Python 3
